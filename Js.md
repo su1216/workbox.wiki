@@ -1,8 +1,8 @@
 ## android - js接口调试
 这里可以对通过`JavascriptInterface`注解暴露给WebView的方法进行测试。通过`NoteJsCallAndroid`注解到方法上可以配置方法所需要的参数。调用方只需按着页面的提示传递参数即可。测试页面为一个WebView，点击`run`按钮相当于在WebView中调用我们暴露给其的函数。如果成功调用，表示暴露的接口OK。
 
-当我们给WebView通过多个对象暴露方法时，debugger会生成多个配置文件，在测试页面中，您可以看到当前函数应该通过哪个注入对象进行调用。
-![](https://github.com/su1216/debugger/blob/master/images/js_call.png)
+当我们给WebView通过多个对象暴露方法时，workbox会生成多个配置文件，在测试页面中，您可以看到当前函数应该通过哪个注入对象进行调用。
+![](https://github.com/su1216/workbox/blob/master/images/js_call.png)
 
 
 
@@ -13,4 +13,4 @@
 
 在方法调试页面中，右上角的菜单中可以对参数进行格式化（如果参数为json格式），也可以重置参数。 最上面的黄色字体为`NoteJsFunction`中的您对函数描述的配置信息
 
-![](https://github.com/su1216/debugger/blob/master/images/rhino_js_funtion_detail.png)
+![](https://github.com/su1216/workbox/blob/master/images/rhino_js_funtion_detail.png)
