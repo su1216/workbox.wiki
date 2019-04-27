@@ -16,3 +16,5 @@ if (BuildConfig.DEBUG) {
 
 ## 应用日志
 查看当前应用日志，可根据level、tag以及关键词过滤日志。若日志内容过多，请通过删除菜单及时清理日志。
+
+![](https://github.com/su1216/workbox/blob/master/images/logs.jpg)
