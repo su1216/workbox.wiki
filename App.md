@@ -8,9 +8,6 @@
 ![](https://github.com/su1216/workbox/blob/master/images/activity_mock_and_launch.png)
 
 
-### manifest文件查看
-这里已将workbox自身的四大组件信息过滤不再这里显示。
-
 ## 数据查看与导出
 在build时如果未启用instant run功能，则可以在这里将已经安装好的app其安装包导出到sdcard指定目录中。这里还可以将app的数据库、SharedPreference等文件导出到sdcard中。也可将Manifest文件导出到sdcard中，如果想直接查看，可在`组件信息` -> `manifest文件`中查看
 
