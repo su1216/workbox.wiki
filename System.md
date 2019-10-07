@@ -6,3 +6,7 @@
 
 ## 其他
 这部分其余均为信息展示，内容包含系统各种软硬件信息。
+
+
+<br><br><br>
+![](https://github.com/su1216/workbox/blob/master/images/device_info.jpg?raw=true)
