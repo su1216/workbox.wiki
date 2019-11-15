@@ -7,3 +7,8 @@ Log部分可自动收集并存储应用崩溃日志，可查看应用日志，�
 Others部分可以调试通过JavascriptInterface注解为WebView提供的接口，如果集成了rhino框架，也可以通过rhino直接调用js进行调试
 
 Ui部分可以对组件位置进行校准，可以测量距离，屏幕拾色
+
+
+## 悬浮面板
+悬浮面板配置页面可以自定义面板内容，长按面板模块拖拽排序。<br><br>
+![](https://github.com/su1216/workbox/blob/master/images/float_panel_settings.jpg)
